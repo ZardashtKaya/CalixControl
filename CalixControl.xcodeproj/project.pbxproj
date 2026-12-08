@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02A1C4746FD8FE78041C6467 /* CalixRouterClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AB5B7D753B0DCCC42C90811 /* CalixRouterClient.swift */; };
+		09E502300B367CFFED8CF3F8 /* DiagnosticsLogsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9B09E20815CE08694EA1C4 /* DiagnosticsLogsViews.swift */; };
+		0BC73472005300C085A5BB7F /* ParentalControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F96EC619152195C76E76D7 /* ParentalControlView.swift */; };
+		19E760148124DC095F12E262 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86DA5A35AD0CB6A94C37E93 /* KeychainHelper.swift */; };
+		1A54FAE17607FBE9CEBBD64B /* LANSpeedMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59818D8AEEB133FD2F55DC6B /* LANSpeedMonitor.swift */; };
+		1D9FCCF6C7BD3E12BFBA1109 /* DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C35F4317C209E847E38CF7B /* DevicesView.swift */; };
+		260AB77787FEEEEA9A1C5B53 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC71FA659B300B92884847C /* Haptics.swift */; };
+		263DC649A80DC4A0F723D19B /* OptimizerSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273862020E04846612DB5077 /* OptimizerSheetView.swift */; };
+		2943C51C8DA3ACF9DD29D1F4 /* WiFiManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C4CA1FB9A7D93E6F46CA0C0 /* WiFiManagerView.swift */; };
+		2ACB664CA57642C10FACCD9E /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25CBDBDF7281760AAD664962 /* LoginView.swift */; };
+		2FF17F1729352E12D3BE3358 /* SecurityModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E6EA0E912FC5F1C704EC97 /* SecurityModels.swift */; };
+		31F9F901A6ABB74A8DB3D7EA /* CalixRouterClient+System.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDBC99CB4C363A894AF30FE1 /* CalixRouterClient+System.swift */; };
+		32BD57E15CA93D60681608C8 /* CalixRouterClient+Security.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D31B2E35A3F2B896E4B102 /* CalixRouterClient+Security.swift */; };
+		3849069A7B496BB8CDFF1E88 /* SystemModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 807C6C8309D5755D58B91B4B /* SystemModels.swift */; };
+		39BF79DF40174D5184736C09 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5351F2670934E18CB624FA56 /* Theme.swift */; };
+		3BD8E5FE03FF8F6720F7EC47 /* SecurityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9D9CFBD1A63F3952CE63E7B /* SecurityViews.swift */; };
+		3CB73DE6C83C32FE0E57C06C /* WiFiExtrasViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71412A812E3B8907457FEECC /* WiFiExtrasViews.swift */; };
+		3D8A0BD5FBE93B0D16BFF3FD /* RouterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 394A9D37F8665728A505F0F9 /* RouterStore.swift */; };
+		4202FC4714035B69218F227C /* CalixRouterClient+Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B9053353B5B35C81DAF280 /* CalixRouterClient+Network.swift */; };
+		4239DFF5666654CE7D15774E /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE72D7739C19578EF53BCB28 /* DashboardView.swift */; };
+		44A40B19EF34CFA3B7F62BFF /* CalixRouterClient+WiFi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619675252AE60A4BFFAC2CD8 /* CalixRouterClient+WiFi.swift */; };
+		44E9FF9083971B5D8D93DE46 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE3950A1871277459ECB057 /* Components.swift */; };
+		4824A25FF97B8EC869C8AD91 /* RouterStore+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3DEC3EAC4712E71A4F28DC /* RouterStore+Actions.swift */; };
+		4FEA16EB326EDC6E28975166 /* NetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D06A74BB236A759DF8F7F2CC /* NetworkModels.swift */; };
+		848E8BD83CF65A9040D6473E /* RouterStore+Optimizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA38BB9E0DFFD4EFC52C98DF /* RouterStore+Optimizer.swift */; };
+		898A4A78ACBE7F6F984EF801 /* PowerUserViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4605748531913E598B64B81 /* PowerUserViews.swift */; };
+		967726D6D78FA7D8321FC88A /* CalixControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A12A86AF577706E254BFF17B /* CalixControlApp.swift */; };
+		967BA0FE4E56E9FA0F8736A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CBAC2EB9F2BFBA10E3F9C375 /* Assets.xcassets */; };
+		B08FC995A4420E05539465CA /* HTMLTableParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4762CF778CEE37A0F2D4614B /* HTMLTableParser.swift */; };
+		B1084D0ACE9833DB37F17F28 /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11472429977EF88674D3E8C /* ToolsView.swift */; };
+		B495DF9AED287D86F5FFA556 /* NetworkSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4590DF884A71C91567365EA2 /* NetworkSettingsView.swift */; };
+		BA04FA6F5043678B70B67EEE /* RoutingNetworkViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB29C0319A2AE7F4D0BA5183 /* RoutingNetworkViews.swift */; };
+		BB2E83306436F1436844193F /* BiometricAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C7749E252EDA9AD47D4C00 /* BiometricAuthService.swift */; };
+		BBB21B15F9EAACF6832701DB /* WiFiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A6297D630137D8FF07D0D55 /* WiFiModels.swift */; };
+		DE69138BDBB129DB552CAEFF /* CalixErrorDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166BC4BC4A87A69488DD0F68 /* CalixErrorDecoder.swift */; };
+		DED41EA78F7FF98B5C518D6C /* GatewayModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35109586B161C943905461D0 /* GatewayModels.swift */; };
+		F858BB9A8D970FFC439064EC /* TelemetryCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE2230043B9FA0FA8B2EC91 /* TelemetryCharts.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		166BC4BC4A87A69488DD0F68 /* CalixErrorDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalixErrorDecoder.swift; sourceTree = "<group>"; };
+		1C4CA1FB9A7D93E6F46CA0C0 /* WiFiManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiManagerView.swift; sourceTree = "<group>"; };
+		21E6EA0E912FC5F1C704EC97 /* SecurityModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityModels.swift; sourceTree = "<group>"; };
+		25CBDBDF7281760AAD664962 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		273862020E04846612DB5077 /* OptimizerSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptimizerSheetView.swift; sourceTree = "<group>"; };
+		2C35F4317C209E847E38CF7B /* DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesView.swift; sourceTree = "<group>"; };
+		35109586B161C943905461D0 /* GatewayModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewayModels.swift; sourceTree = "<group>"; };
+		394A9D37F8665728A505F0F9 /* RouterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouterStore.swift; sourceTree = "<group>"; };
+		3A6297D630137D8FF07D0D55 /* WiFiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiModels.swift; sourceTree = "<group>"; };
+		4590DF884A71C91567365EA2 /* NetworkSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkSettingsView.swift; sourceTree = "<group>"; };
+		45C7749E252EDA9AD47D4C00 /* BiometricAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricAuthService.swift; sourceTree = "<group>"; };
+		4762CF778CEE37A0F2D4614B /* HTMLTableParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLTableParser.swift; sourceTree = "<group>"; };
+		5351F2670934E18CB624FA56 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		59818D8AEEB133FD2F55DC6B /* LANSpeedMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANSpeedMonitor.swift; sourceTree = "<group>"; };
+		59B9053353B5B35C81DAF280 /* CalixRouterClient+Network.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalixRouterClient+Network.swift"; sourceTree = "<group>"; };
+		619675252AE60A4BFFAC2CD8 /* CalixRouterClient+WiFi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalixRouterClient+WiFi.swift"; sourceTree = "<group>"; };
+		71412A812E3B8907457FEECC /* WiFiExtrasViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiExtrasViews.swift; sourceTree = "<group>"; };
+		73D31B2E35A3F2B896E4B102 /* CalixRouterClient+Security.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalixRouterClient+Security.swift"; sourceTree = "<group>"; };
+		7AB5B7D753B0DCCC42C90811 /* CalixRouterClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalixRouterClient.swift; sourceTree = "<group>"; };
+		807C6C8309D5755D58B91B4B /* SystemModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemModels.swift; sourceTree = "<group>"; };
+		A12A86AF577706E254BFF17B /* CalixControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalixControlApp.swift; sourceTree = "<group>"; };
+		B11472429977EF88674D3E8C /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		BB3DEC3EAC4712E71A4F28DC /* RouterStore+Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RouterStore+Actions.swift"; sourceTree = "<group>"; };
+		BDBC99CB4C363A894AF30FE1 /* CalixRouterClient+System.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalixRouterClient+System.swift"; sourceTree = "<group>"; };
+		CB29C0319A2AE7F4D0BA5183 /* RoutingNetworkViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutingNetworkViews.swift; sourceTree = "<group>"; };
+		CBAC2EB9F2BFBA10E3F9C375 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CBE3950A1871277459ECB057 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		CFE2230043B9FA0FA8B2EC91 /* TelemetryCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryCharts.swift; sourceTree = "<group>"; };
+		D06A74BB236A759DF8F7F2CC /* NetworkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkModels.swift; sourceTree = "<group>"; };
+		E4605748531913E598B64B81 /* PowerUserViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerUserViews.swift; sourceTree = "<group>"; };
+		EE72D7739C19578EF53BCB28 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		EFCB03BBE762D2891CC7A8FA /* CalixControl.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CalixControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3F96EC619152195C76E76D7 /* ParentalControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalControlView.swift; sourceTree = "<group>"; };
+		F86DA5A35AD0CB6A94C37E93 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		F9D9CFBD1A63F3952CE63E7B /* SecurityViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityViews.swift; sourceTree = "<group>"; };
+		FA38BB9E0DFFD4EFC52C98DF /* RouterStore+Optimizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RouterStore+Optimizer.swift"; sourceTree = "<group>"; };
+		FAC71FA659B300B92884847C /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		FB9B09E20815CE08694EA1C4 /* DiagnosticsLogsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsLogsViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1225EDC4AACE55209E0A40BE /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				CBE3950A1871277459ECB057 /* Components.swift */,
+				FAC71FA659B300B92884847C /* Haptics.swift */,
+				CFE2230043B9FA0FA8B2EC91 /* TelemetryCharts.swift */,
+				5351F2670934E18CB624FA56 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		541DCE44601E94651FB41F2E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				35109586B161C943905461D0 /* GatewayModels.swift */,
+				D06A74BB236A759DF8F7F2CC /* NetworkModels.swift */,
+				21E6EA0E912FC5F1C704EC97 /* SecurityModels.swift */,
+				807C6C8309D5755D58B91B4B /* SystemModels.swift */,
+				3A6297D630137D8FF07D0D55 /* WiFiModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6DDB1102868D29E54B4B8B97 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EFCB03BBE762D2891CC7A8FA /* CalixControl.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		95F94FEA7CF2EDAF68E41C6B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CBAC2EB9F2BFBA10E3F9C375 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		991C8430FE1D395B29D4F787 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A12A86AF577706E254BFF17B /* CalixControlApp.swift */,
+				1225EDC4AACE55209E0A40BE /* DesignSystem */,
+				541DCE44601E94651FB41F2E /* Models */,
+				EAEC5CDE2D25FD04B0C0C4E8 /* Services */,
+				C3BFE50EB12A8825F4487DFD /* State */,
+				9E6388990C1088E0731306CC /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		9E6388990C1088E0731306CC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE72D7739C19578EF53BCB28 /* DashboardView.swift */,
+				2C35F4317C209E847E38CF7B /* DevicesView.swift */,
+				FB9B09E20815CE08694EA1C4 /* DiagnosticsLogsViews.swift */,
+				25CBDBDF7281760AAD664962 /* LoginView.swift */,
+				4590DF884A71C91567365EA2 /* NetworkSettingsView.swift */,
+				273862020E04846612DB5077 /* OptimizerSheetView.swift */,
+				F3F96EC619152195C76E76D7 /* ParentalControlView.swift */,
+				E4605748531913E598B64B81 /* PowerUserViews.swift */,
+				CB29C0319A2AE7F4D0BA5183 /* RoutingNetworkViews.swift */,
+				F9D9CFBD1A63F3952CE63E7B /* SecurityViews.swift */,
+				B11472429977EF88674D3E8C /* ToolsView.swift */,
+				71412A812E3B8907457FEECC /* WiFiExtrasViews.swift */,
+				1C4CA1FB9A7D93E6F46CA0C0 /* WiFiManagerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C3BFE50EB12A8825F4487DFD /* State */ = {
+			isa = PBXGroup;
+			children = (
+				394A9D37F8665728A505F0F9 /* RouterStore.swift */,
+				BB3DEC3EAC4712E71A4F28DC /* RouterStore+Actions.swift */,
+				FA38BB9E0DFFD4EFC52C98DF /* RouterStore+Optimizer.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		EAEC5CDE2D25FD04B0C0C4E8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				45C7749E252EDA9AD47D4C00 /* BiometricAuthService.swift */,
+				166BC4BC4A87A69488DD0F68 /* CalixErrorDecoder.swift */,
+				7AB5B7D753B0DCCC42C90811 /* CalixRouterClient.swift */,
+				59B9053353B5B35C81DAF280 /* CalixRouterClient+Network.swift */,
+				73D31B2E35A3F2B896E4B102 /* CalixRouterClient+Security.swift */,
+				BDBC99CB4C363A894AF30FE1 /* CalixRouterClient+System.swift */,
+				619675252AE60A4BFFAC2CD8 /* CalixRouterClient+WiFi.swift */,
+				4762CF778CEE37A0F2D4614B /* HTMLTableParser.swift */,
+				F86DA5A35AD0CB6A94C37E93 /* KeychainHelper.swift */,
+				59818D8AEEB133FD2F55DC6B /* LANSpeedMonitor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F8BD85C70C30357ACCAAE54B = {
+			isa = PBXGroup;
+			children = (
+				95F94FEA7CF2EDAF68E41C6B /* Resources */,
+				991C8430FE1D395B29D4F787 /* Sources */,
+				6DDB1102868D29E54B4B8B97 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A14AF66D4743AD87A6FB5F96 /* CalixControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE13897F21AB65535EBAE427 /* Build configuration list for PBXNativeTarget "CalixControl" */;
+			buildPhases = (
+				2D2E88BA46817C2A9AEE303D /* Sources */,
+				941600CE8411C050226A09FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CalixControl;
+			packageProductDependencies = (
+			);
+			productName = CalixControl;
+			productReference = EFCB03BBE762D2891CC7A8FA /* CalixControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5CE23293495FE844632FDD69 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A14AF66D4743AD87A6FB5F96 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6763A5AC056EF933A07CED05 /* Build configuration list for PBXProject "CalixControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F8BD85C70C30357ACCAAE54B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DDB1102868D29E54B4B8B97 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A14AF66D4743AD87A6FB5F96 /* CalixControl */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		941600CE8411C050226A09FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				967BA0FE4E56E9FA0F8736A7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2D2E88BA46817C2A9AEE303D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB2E83306436F1436844193F /* BiometricAuthService.swift in Sources */,
+				967726D6D78FA7D8321FC88A /* CalixControlApp.swift in Sources */,
+				DE69138BDBB129DB552CAEFF /* CalixErrorDecoder.swift in Sources */,
+				4202FC4714035B69218F227C /* CalixRouterClient+Network.swift in Sources */,
+				32BD57E15CA93D60681608C8 /* CalixRouterClient+Security.swift in Sources */,
+				31F9F901A6ABB74A8DB3D7EA /* CalixRouterClient+System.swift in Sources */,
+				44A40B19EF34CFA3B7F62BFF /* CalixRouterClient+WiFi.swift in Sources */,
+				02A1C4746FD8FE78041C6467 /* CalixRouterClient.swift in Sources */,
+				44E9FF9083971B5D8D93DE46 /* Components.swift in Sources */,
+				4239DFF5666654CE7D15774E /* DashboardView.swift in Sources */,
+				1D9FCCF6C7BD3E12BFBA1109 /* DevicesView.swift in Sources */,
+				09E502300B367CFFED8CF3F8 /* DiagnosticsLogsViews.swift in Sources */,
+				DED41EA78F7FF98B5C518D6C /* GatewayModels.swift in Sources */,
+				B08FC995A4420E05539465CA /* HTMLTableParser.swift in Sources */,
+				260AB77787FEEEEA9A1C5B53 /* Haptics.swift in Sources */,
+				19E760148124DC095F12E262 /* KeychainHelper.swift in Sources */,
+				1A54FAE17607FBE9CEBBD64B /* LANSpeedMonitor.swift in Sources */,
+				2ACB664CA57642C10FACCD9E /* LoginView.swift in Sources */,
+				4FEA16EB326EDC6E28975166 /* NetworkModels.swift in Sources */,
+				B495DF9AED287D86F5FFA556 /* NetworkSettingsView.swift in Sources */,
+				263DC649A80DC4A0F723D19B /* OptimizerSheetView.swift in Sources */,
+				0BC73472005300C085A5BB7F /* ParentalControlView.swift in Sources */,
+				898A4A78ACBE7F6F984EF801 /* PowerUserViews.swift in Sources */,
+				4824A25FF97B8EC869C8AD91 /* RouterStore+Actions.swift in Sources */,
+				848E8BD83CF65A9040D6473E /* RouterStore+Optimizer.swift in Sources */,
+				3D8A0BD5FBE93B0D16BFF3FD /* RouterStore.swift in Sources */,
+				BA04FA6F5043678B70B67EEE /* RoutingNetworkViews.swift in Sources */,
+				2FF17F1729352E12D3BE3358 /* SecurityModels.swift in Sources */,
+				3BD8E5FE03FF8F6720F7EC47 /* SecurityViews.swift in Sources */,
+				3849069A7B496BB8CDFF1E88 /* SystemModels.swift in Sources */,
+				F858BB9A8D970FFC439064EC /* TelemetryCharts.swift in Sources */,
+				39BF79DF40174D5184736C09 /* Theme.swift in Sources */,
+				B1084D0ACE9833DB37F17F28 /* ToolsView.swift in Sources */,
+				3CB73DE6C83C32FE0E57C06C /* WiFiExtrasViews.swift in Sources */,
+				2943C51C8DA3ACF9DD29D1F4 /* WiFiManagerView.swift in Sources */,
+				BBB21B15F9EAACF6832701DB /* WiFiModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		30704DB196DBFC36E11FAE76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zardasht.CalixControl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81834315CEDFB25B595A0089 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9723405E2BB02EE86700FFE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zardasht.CalixControl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9F570997325A8C0472D184B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6763A5AC056EF933A07CED05 /* Build configuration list for PBXProject "CalixControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81834315CEDFB25B595A0089 /* Debug */,
+				9F570997325A8C0472D184B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE13897F21AB65535EBAE427 /* Build configuration list for PBXNativeTarget "CalixControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30704DB196DBFC36E11FAE76 /* Debug */,
+				9723405E2BB02EE86700FFE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5CE23293495FE844632FDD69 /* Project object */;
+}

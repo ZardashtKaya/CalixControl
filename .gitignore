@@ -1,0 +1,19 @@
+# Xcode Build Artifacts
+Build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Xcode User & Workspace State
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Swift Package Manager
+.swiftpm/
+
+# macOS Finder Metadata
+.DS_Store
